@@ -45,9 +45,8 @@
 
 \title{Waiting, weighted:\\ optimal decision bounds when the cost of time changes}
 \author{Ryan Kamp\\[0.5ex]
-  {\small Department of Computer Science, University of Cincinnati}\\
-  {\small Cincinnati, OH 45221, USA}\\
-  {\small\href{mailto:kamprj@mail.uc.edu}{\nolinkurl{kamprj@mail.uc.edu}}}}
+  {\small\href{https://github.com/ryanjosephkamp/speed-accuracy-tradeoff/blob/main/AI-USE.md}{An
+  independent AI-assisted follow-up; not peer reviewed.}}}
 \date{November 2026}
 
 \begin{document}
@@ -961,9 +960,9 @@ $c(t) = \ScalingCost\,e^{a f(t)}$ with $f(t) = 0.6\sin(1.3t + 0.4) + 0.5\sin(3.1
 0.4\sin(5.2t + 4)$. We score each amplitude on the paper's grid and again on one twice as fine in time and
 space. Up to $a = 0.4$, each doubling multiplies the per-moment rule's loss by
 \ScalingPmGrowthLow{} to \ScalingPmGrowthHigh, close to the 4 of a second-order loss; its effective
-order there is \ScalingPmOrder. The weighted rule's loss is far smaller, and only from $a = 0.2$ up
-is it large enough for the two grids to agree on it, to within \ScalingGridChangeTwo\% at
-$a = 0.2$ and better above; at the smallest amplitude, its sign even differs between them. From
+order there is \ScalingPmOrder. The weighted rule's loss is far smaller. The two grids agree on it
+to within \ScalingGridChangeTwo\% at $a = 0.2$ and better above, but at the smallest amplitude, its
+sign even differs between them. From
 $a = 0.2$ to 0.8, its effective order is \ScalingWbOrderLow{} on one grid and \ScalingWbOrderHigh{}
 on the other. That is consistent with the heuristic fourth order of \cref{sec:loss}, but it is
 a measurement over a short range, not an asymptotic result.
@@ -1256,6 +1255,12 @@ of time at the cued moment instead, the same design could measure the lead direc
 The code that computes the exact policies, the rules, the scoring, and every number, table, and
 figure in this paper, except the timings in \cref{sec:rule}, is available at \url{https://github.com/ryanjosephkamp/speed-accuracy-tradeoff}.
 
+\section*{About this paper}
+The original capstone (April 2025) and its summer 2025 extension were my own work, done without AI.
+This fall 2026 follow-up was made with AI assistance, as a learning project: to find what I got
+wrong, fix it, and see what else the work could show. It hasn't been checked by an expert in the
+field, isn't peer reviewed, and won't be submitted for publication.
+
 \bibliographystyle{plainnat}
 \bibliography{references}
 
@@ -1312,8 +1317,8 @@ as $V$ shrinks.
 
 (c) Compare with the constant costs $c_{\max}$ and $c_{\min}$, using (b).
 
-(d) For a fixed stopping time $\tau$,
-$\int_0^\tau c(t'+s)\dd s - \int_0^\tau c(t+s)\dd s = \int_{t+\tau}^{t'+\tau} c - \int_t^{t'} c$,
+(d) The bound is symmetric in $t$ and $t'$, so take $t' \ge t$. For a fixed stopping time $\tau$,
+$\int_0^\tau c(t'+s)\dd s - \int_0^\tau c(t+s)\dd s = \int_{t+\tau}^{t'+\tau} c - \int_t^{t'} c$.
 The two integrals on the right run over intervals of length $|t' - t|$, so each lies between
 $c_{\min}|t' - t|$ and $c_{\max}|t' - t|$, and their difference is at most
 $(c_{\max} - c_{\min})|t' - t|$ in absolute value. Take suprema.

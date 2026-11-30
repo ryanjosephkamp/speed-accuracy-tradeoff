@@ -13,7 +13,7 @@ whatever the cost. A rule built on the result, the weighted look-ahead, is teste
 policy on 210 held-out cost schedules.
 
 - **Paper:** [`paper/Kamp-2026-Waiting-weighted.pdf`](paper/Kamp-2026-Waiting-weighted.pdf)
-  (version 1.2, November 2026), with its LaTeX source in `paper/`.
+  (version 1.3, November 2026), with its LaTeX source in `paper/`.
 - **Site:** the decision machine, an interactive explainer with live versions of the paper's
   results, at https://speed-accuracy.rk-folio-5f2dc2.pages.dev. Its source is in `site/`.
 - **Talk and poster:** the slides,
@@ -30,6 +30,7 @@ This project revisits my 2025 undergraduate research capstone at the University 
 which implemented Jan Drugowitsch's notes on normative solutions to the speed-accuracy trade-off
 from the FENS-Hertie 2015 Winter School. That repository stays as it was. This one is a new
 implementation with tests, and the site lists what was wrong in the 2025 code and what changed.
+Unlike the 2025 work, this follow-up was made with AI assistance; see [`AI-USE.md`](AI-USE.md).
 
 ## What's here
 
@@ -86,4 +87,4 @@ sits beside them.
 ## Cite
 
 Ryan Kamp. *Waiting, weighted: optimal decision bounds when the cost of time changes.* Version
-1.2, November 2026. Preprint. `CITATION.cff` has the same in citation-file form.
+1.3, November 2026. `CITATION.cff` has the same in citation-file form.
