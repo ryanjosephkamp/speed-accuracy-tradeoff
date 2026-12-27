@@ -15,7 +15,7 @@ policy on 210 held-out cost schedules.
 - **Paper:** [`paper/Kamp-2026-Waiting-weighted.pdf`](paper/Kamp-2026-Waiting-weighted.pdf)
   (version 1.3, November 2026), with its LaTeX source in `paper/`.
 - **Site:** the decision machine, an interactive explainer with live versions of the paper's
-  results, at https://speed-accuracy.rk-folio-5f2dc2.pages.dev. Its source is in `site/`.
+  results, at https://waiting-weighted.ryanjosephkamp.com. Its source is in `site/`.
 - **Talk and poster:** the slides,
   [`talk/Kamp-2026-Waiting-weighted-talk.pdf`](talk/Kamp-2026-Waiting-weighted-talk.pdf), and the
   poster, [`poster/Kamp-2026-Waiting-weighted-poster.pdf`](poster/Kamp-2026-Waiting-weighted-poster.pdf)
